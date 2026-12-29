@@ -1,0 +1,72 @@
+АВТОРЫ И ЛИЦЕНЗИИ ИЗОБРАЖЕНИЙ
+
+Фотографии иллюстрируют категории снаряжения. Они не подтверждают
+наличие изображённой модели на складе, место съёмки или одобрение
+проката фотографом, спортсменом или изготовителем оборудования.
+В финальной версии не использованы генеративные модели инвентаря.
+
+ГОРА
+Sami Anas. Mountain peak in snow under blue sky.
+https://www.pexels.com/photo/mountain-peak-in-snow-under-blue-sky-5641963/
+Лицензия Pexels: https://www.pexels.com/license/
+Мастер-файл 5472×3644. Выделен передний горный хребет, скорректирована
+его яркость; сделаны мобильный кроп и WebP-копии.
+Файлы: hero-alpine.webp, hero-alpine-front.webp,
+hero-alpine-mobile.webp, hero-alpine-front-mobile.webp.
+
+ГОРНЫЕ ЛЫЖИ
+Vilnis Husko (Pexels: «1 Vilnis Husko»). Green and Black Ski Blades.
+https://www.pexels.com/photo/green-and-black-ski-blades-10692420/
+Лицензия Pexels: https://www.pexels.com/license/
+Полный фотографический мастер 4000×6000. С исходного снимка изолированы
+лыжи, палки и ботинки, вся резкость пересчитана без AI-апскейла.
+Цвет исходного инвентаря умеренно приглушён, выполнен WebP-экспорт.
+Файл: gear-skis.webp.
+
+СНОУБОРД
+Burtonbluntsnowboard. Snowboard with Strap-In Bindings and Stomp Pad.png.
+https://commons.wikimedia.org/wiki/File:Snowboard_with_Strap-In_Bindings_and_Stomp_Pad.png
+Лицензия: Creative Commons Attribution 3.0 Unported (CC BY 3.0).
+https://creativecommons.org/licenses/by/3.0/
+На настоящем снимке – Burton Blunt с установленными ременными Cartel.
+Использована доступная 1920 px копия исходной фотографии; удалены
+плитка и фон через alpha-маску, выполнен поворот, изменена цветность
+для единообразия и сделан WebP-экспорт. Файл: gear-board.webp.
+Изображение автора не является обещанием конкретной модели проката.
+
+ДЕТСКИЕ ЛЫЖИ
+FiveXdollars. Nordica Skis.jpg, 3 июня 2023, Wikimedia Commons.
+На исходном фото: детская горная лыжа Nordica Dobermann SLJ.
+https://commons.wikimedia.org/wiki/File:Nordica_Skis.jpg
+Лицензия исходника и производного изображения gear-junior.webp:
+Creative Commons Attribution–ShareAlike 4.0 International (CC BY-SA 4.0).
+https://creativecommons.org/licenses/by-sa/4.0/
+Использован фотографический мастер 917×4032. Из снимка выделена одна
+настоящая лыжа; один фотографический объект дважды размещён в изображении
+пары. Обрезка, небольшой поворот, прозрачный фон, цветокоррекция,
+WebP-экспорт. Условия ShareAlike относятся к производному изображению,
+не заявляются как лицензия на весь сайт.
+
+ШЛЕМ И МАСКА
+anish. Ski Helmet and Goggles with Mountain Backdrop.
+https://www.pexels.com/photo/ski-helmet-and-goggles-with-mountain-backdrop-41718548/
+Лицензия Pexels: https://www.pexels.com/license/
+Из полного реального фото 4312×3360 выделены шлем, маска и ремешок;
+удалены задний план и опора. Тон и пиксельная резкость приведены
+к единой визуальной серии. Файл: gear-helmet.webp.
+
+СНОУБОРДИСТ / ФИНАЛЬНАЯ СЦЕНА
+Jan Kopřiva. Man on Snowboard in Black and White.
+https://www.pexels.com/photo/man-on-snowboard-in-black-and-white-6721020/
+Лицензия Pexels: https://www.pexels.com/license/
+Из полного реального снимка 6942×4630 выполнены широкий и вертикальный
+кроп вокруг спортсмена и снежного шлейфа. Холодная, сдержанная ч/б гамма.
+Файлы: ride-wide.webp (2048×896), ride-mobile.webp (800×1000).
+
+ШРИФТЫ
+Onest и IBM Plex Mono – SIL Open Font License 1.1.
+Официальные исходники:
+https://github.com/google/fonts/tree/main/ofl/onest
+https://github.com/google/fonts/tree/main/ofl/ibmplexmono
+Тексты лицензий: fonts/onest-OFL.txt и fonts/ibm-plex-mono-OFL.txt.
+
